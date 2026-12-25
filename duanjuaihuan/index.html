@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>短剧ai换脸在线_短剧换脸工具评测_短剧AI换脸平台推荐</title>
+<meta name="description" content="短剧ai换脸在线服务平台介绍，涵盖短剧换脸工具对比、成片效果评测、角色替换流程与在线免费试用指引，帮助创作者快速完成短剧AI换脸。">
+<meta name="keywords" content="短剧ai换脸在线,短剧换脸,短剧AI换脸工具,短剧换脸平台">
+<link rel="canonical" href="https://duanju-face.example.com/">
+<meta property="og:title" content="短剧ai换脸在线_短剧换脸工具评测_短剧AI换脸平台推荐">
+<meta property="og:description" content="短剧ai换脸在线服务平台，提供短剧换脸工具评测、成片效果对比与在线制作指引。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --c-brand:#3a4cf0;
+  --c-brand-deep:#242f9e;
+  --c-accent:#ff8a3d;
+  --c-ink:#1c1f2b;
+  --c-ink-soft:#4a5068;
+  --c-line:#dde1ee;
+  --c-bg:#f5f7ff;
+  --c-card:#ffffff;
+  --c-mint:#12b7a6;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(36,47,158,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:1.6rem}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5em;
+  padding:.75em 1.6em;border-radius:999px;border:1px solid transparent;
+  font-weight:600;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+  font-size:.95rem;background:var(--c-card);color:var(--c-brand-deep);border-color:var(--c-line);
+}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px}
+.btn-primary{background:linear-gradient(120deg,var(--c-brand),var(--c-brand-deep));color:#fff;border-color:transparent}
+.btn-accent{background:var(--c-accent);color:#231200;border-color:transparent}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,247,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--c-line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--c-brand-deep);letter-spacing:.3px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--c-brand),var(--c-mint));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--c-line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;position:relative;
+}
+.nav-toggle span{
+  position:absolute;left:11px;right:11px;height:2px;background:var(--c-ink);
+  transition:.25s;border-radius:2px;
+}
+.nav-toggle span:nth-child(1){top:13px}
+.nav-toggle span:nth-child(2){top:19px}
+.nav-toggle span:nth-child(3){top:25px}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.nav-links{display:flex;align-items:center;gap:1.5rem;list-style:none;margin:0;padding:0}
+.nav-links a{color:var(--c-ink-soft);font-weight:600;font-size:.95rem;padding:.3em 0;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--c-brand-deep);border-bottom-color:var(--c-brand);text-decoration:none}
+.nav-cta{margin-left:.4rem}
+
+/* hero */
+.hero{
+  padding:4rem 0 3.4rem;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(58,76,240,.16),transparent 70%),
+    radial-gradient(700px 380px at 8% 110%,rgba(18,183,166,.14),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.4em;font-size:.82rem;font-weight:700;
+  color:var(--c-brand-deep);background:rgba(58,76,240,.10);
+  padding:.35em .9em;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,2.9rem);letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--c-brand-deep)}
+.hero-lead{color:var(--c-ink-soft);font-size:1.05rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-12px;background:var(--c-card);border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;
+  border:1px solid var(--c-line);
+}
+.hero-badge strong{display:block;font-size:1.05rem;color:var(--c-brand-deep)}
+.hero-badge span{font-size:.78rem;color:var(--c-ink-soft)}
+.stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.6rem}
+.stat{background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);padding:1rem 1.1rem;text-align:center}
+.stat strong{display:block;font-size:1.5rem;color:var(--c-brand-deep)}
+.stat span{font-size:.82rem;color:var(--c-ink-soft)}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head p{color:var(--c-ink-soft)}
+.section-alt{background:var(--c-card)}
+
+/* feature cards */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(58,76,240,.35)}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{font-size:.9rem;color:var(--c-ink-soft);margin:0}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.6rem}
+.tag{font-size:.75rem;background:var(--c-bg);border:1px solid var(--c-line);color:var(--c-ink-soft);border-radius:999px;padding:.15em .7em}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--c-line)}
+.like-btn{
+  background:none;border:1px solid var(--c-line);border-radius:999px;padding:.3em .9em;
+  font-size:.82rem;cursor:pointer;color:var(--c-ink-soft);transition:.2s;font-weight:600;
+}
+.like-btn:hover{border-color:var(--c-brand);color:var(--c-brand-deep)}
+.like-btn.is-liked{background:rgba(255,138,61,.14);border-color:var(--c-accent);color:#a24a10}
+.fav-btn{
+  background:none;border:none;cursor:pointer;font-size:.82rem;color:var(--c-ink-soft);
+  font-weight:600;padding:.3em .2em;
+}
+.fav-btn.is-fav{color:var(--c-brand-deep)}
+.fav-btn.is-fav::before{content:"★ "}
+.fav-btn::before{content:"☆ "}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--c-line);background:var(--c-card);border-radius:999px;
+  padding:.4em 1.1em;font-size:.88rem;cursor:pointer;color:var(--c-ink-soft);font-weight:600;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--c-brand);color:var(--c-brand-deep)}
+.chip.is-active,.chip[aria-pressed="true"]{background:var(--c-brand-deep);color:#fff;border-color:var(--c-brand-deep)}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  border:1px solid var(--c-line);border-radius:999px;padding:.5em 1em;font-size:.9rem;
+  width:min(240px,52vw);background:var(--c-card);color:var(--c-ink);
+}
+.search-box input:focus{outline:2px solid var(--c-brand);outline-offset:1px;border-color:transparent}
+.result-hint{font-size:.85rem;color:var(--c-ink-soft);margin-bottom:1rem;min-height:1.4em}
+
+/* steps */
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.steps li{
+  background:var(--c-bg);border-radius:var(--radius);padding:1.2rem;border:1px solid var(--c-line);
+  position:relative;
+}
+.steps li::before{
+  counter-increment:s;content:counter(s);
+  display:inline-grid;place-items:center;width:32px;height:32px;border-radius:10px;
+  background:linear-gradient(135deg,var(--c-brand),var(--c-mint));color:#fff;font-weight:700;
+  margin-bottom:.7rem;font-size:.9rem;
+}
+.steps h3{font-size:1rem;margin-bottom:.35rem}
+.steps p{font-size:.88rem;color:var(--c-ink-soft);margin:0}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.split ul{padding-left:0;list-style:none;margin:0}
+.split li{position:relative;padding-left:1.6em;margin-bottom:.55rem;color:var(--c-ink-soft);font-size:.94rem}
+.split li::before{content:"✓";position:absolute;left:0;color:var(--c-mint);font-weight:800}
+
+/* faq */
+.faq-item{background:var(--c-card);border:1px solid var(--c-line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--c-ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--c-bg)}
+.faq-q::after{content:"＋";color:var(--c-brand);font-weight:700;transition:transform .25s}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1rem;margin:0;font-size:.9rem;color:var(--c-ink-soft)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--c-brand-deep),var(--c-brand) 55%,var(--c-mint));
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.86);max-width:44em;margin-inline:auto}
+.cta-band .btn{background:#fff;color:var(--c-brand-deep)}
+.cta-band .btn:hover{text-decoration:none}
+
+/* footer */
+.site-footer{background:#141830;color:#c7cbe0;padding:3rem 0 1.6rem;margin-top:3.6rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem;font-size:.88rem}
+.site-footer a{color:#c7cbe0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;
+}
+.toolbar{position:fixed;right:1rem;bottom:1rem;display:flex;flex-direction:column;gap:.55rem;z-index:70}
+.tool-btn{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--c-line);background:var(--c-card);
+  cursor:pointer;box-shadow:var(--shadow);font-size:1.05rem;display:grid;place-items:center;
+  color:var(--c-brand-deep);transition:.2s;
+}
+.tool-btn:hover{transform:translateY(-3px)}
+.tool-btn:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px}
+#toTop{opacity:0;pointer-events:none;transition:.3s}
+#toTop.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#141830;color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:var(--c-card);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1.2rem 1rem;
+    border-bottom:1px solid var(--c-line);display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{border-bottom:1px solid var(--c-line)}
+  .nav-links li:last-child{border-bottom:none}
+  .nav-links a{display:block;padding:.85em 0}
+  .nav-cta{margin:.8rem 0 0}
+  .nav-cta .btn{width:100%}
+  .hero{padding:2.6rem 0 2.4rem}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-badge{position:static;margin-top:1rem}
+  .stats-row{grid-template-columns:1fr;gap:.7rem}
+  .stat{display:flex;justify-content:space-between;align-items:center;text-align:left}
+  .card-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .search-box{margin-left:0}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  h2{font-size:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="短剧ai换脸在线 首页">
+      <span class="logo-mark" aria-hidden="true">AI脸</span>
+      短剧ai换脸在线
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">服务能力</a></li>
+        <li><a href="#tools">工具评测</a></li>
+        <li><a href="#workflow">换脸流程</a></li>
+        <li><a href="#scene">适用场景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li class="nav-cta"><a class="btn btn-primary" href="#contact">在线试用</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">短剧后期 · 角色替换 · 在线完成</span>
+        <h1>短剧ai换脸在线平台，让角色替换<em>像剪辑一样简单</em></h1>
+        <p class="hero-lead">短剧ai换脸在线服务面向竖屏微短剧、品牌植入剧与二次创作团队，提供从人脸定位、光影匹配到音画同步的一站式短剧换脸能力。无需本地显卡，浏览器内上传素材即可预览成片，平均单集处理时长控制在二十分钟以内。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tools">查看换脸工具评测</a>
+          <a class="btn btn-accent" href="#workflow">了解换脸流程</a>
+        </div>
+        <div class="stats-row">
+          <div class="stat"><strong>20分钟</strong><span>单集平均处理时长</span></div>
+          <div class="stat"><strong>4K</strong><span>支持输出分辨率</span></div>
+          <div class="stat"><strong>30+</strong><span>兼容主演素材规格</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1000&q=70" alt="短剧ai换脸在线平台在浏览器中处理竖屏短剧角色画面的工作界面示意" loading="lazy" width="1000" height="750">
+        <figcaption class="hero-badge">
+          <span aria-hidden="true">🎬</span>
+          <span><strong>浏览器一站式</strong><span>上传 · 预览 · 导出，全程在线</span></span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="services" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>短剧ai换脸在线能做什么</h2>
+        <p>短剧换脸的核心难点在于人物频繁侧脸、大幅度情绪变化与快节奏剪辑。平台围绕这三个难点设计能力，让短剧AI换脸工具在真实剧组素材上保持稳定，而不是只在静态正脸照片上出效果。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524253482453-3fed8d2fe12b?auto=format&fit=crop&w=800&q=70" alt="短剧换脸中多角度人脸追踪与关键点定位的示意画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>多角度人脸追踪</h3>
+            <p>支持侧脸、仰头、低头与遮挡场景逐帧定位，短剧ai换脸在线处理时会自动锁定角色面部关键点，减少跳脸与边缘抖动。</p>
+            <div class="tag-row"><span class="tag">侧脸适配</span><span class="tag">遮挡修复</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="短剧换脸后进行肤色与光照明暗匹配的后期调色画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>光影与肤色还原</h3>
+            <p>按原片光源方向重算脸部明暗，短剧换脸平台同步匹配肤色与颗粒，避免换脸后出现脸亮身暗、边缘发灰等常见问题。</p>
+            <div class="tag-row"><span class="tag">光向适配</span><span class="tag">噪点一致</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="竖屏短剧成片在剪辑时间线上进行音画同步的示意画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>音画同步与口型</h3>
+            <p>竖屏短剧节奏快，短剧ai换脸在线在替换面部的同时保留原始口型与表情幅度，导出后可直接进入剪辑时间线，无需二次修补。</p>
+            <div class="tag-row"><span class="tag">口型保留</span><span class="tag">秒级切片段</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="container">
+      <div class="section-head">
+        <h2>短剧换脸工具评测与筛选</h2>
+        <p>以下为团队在实际短剧项目中使用的换脸方案整理，可按成片类型、分辨率与处理时长筛选。点击标签快速过滤，也可以直接输入名称检索。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="工具筛选">
+        <button class="chip is-active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="fast" aria-pressed="false">快速出片</button>
+        <button class="chip" data-filter="hd" aria-pressed="false">高清成片</button>
+        <button class="chip" data-filter="batch" aria-pressed="false">批量处理</button>
+        <div class="search-box">
+          <label for="toolSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索换脸工具</label>
+          <input id="toolSearch" type="search" placeholder="搜索工具名称或用途…" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite"></p>
+
+      <div class="card-grid" id="toolGrid">
+        <article class="card" data-tags="fast">
+          <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=800&q=70" alt="短剧ai换脸在线快速出片模式的手机端预览界面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>迅替 · 竖屏快剪版</h3>
+            <p>面向抢先看的短剧换脸场景，一分钟素材约需三分钟处理，适合先出粗剪版本给导演确认基调。</p>
+            <div class="tag-row"><span class="tag">快速出片</span><span class="tag">竖屏</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="128" data-liked="false" aria-pressed="false">👍 128</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="hd">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="高清短剧换脸成片在调色屏上核对细节的画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>影工坊 · 4K精修</h3>
+            <p>主打成片质量，逐帧修复发丝与下颌边缘，适合需要在流媒体平台上线的高清短剧AI换脸项目。</p>
+            <div class="tag-row"><span class="tag">高清成片</span><span class="tag">边缘精修</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="96" data-liked="false" aria-pressed="false">👍 96</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="batch">
+          <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=800&q=70" alt="多集短剧素材批量排队处理的任务列表画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>群像批处理 · 剧集版</h3>
+            <p>支持一次上传整季素材排队处理，自动识别不同主演并分别绑定替换人脸，适合多角色交叉的短剧换脸平台任务。</p>
+            <div class="tag-row"><span class="tag">批量处理</span><span class="tag">多角绑定</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="154" data-liked="false" aria-pressed="false">👍 154</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="fast hd">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="团队协作审看短剧ai换脸在线成片预览的电脑屏幕" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>云端审片 · 协作版</h3>
+            <p>换脸结果以链接形式分享给演员与制片，支持逐帧批注，改脸需求可直接定位到具体时间码。</p>
+            <div class="tag-row"><span class="tag">快速出片</span><span class="tag">高清成片</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="73" data-liked="false" aria-pressed="false">👍 73</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="hd batch">
+          <img src="https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?auto=format&fit=crop&w=800&q=70" alt="短剧换脸前后对比的并列画面截图" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>对照双轨 · 效果对比</h3>
+            <p>同一时间轴并排放置原片与换脸结果，方便核对表情连贯性与光影一致性，减少返工。</p>
+            <div class="tag-row"><span class="tag">高清成片</span><span class="tag">批量处理</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="112" data-liked="false" aria-pressed="false">👍 112</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="fast">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=70" alt="手机浏览器内进行短剧换脸的在线操作示意图" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>轻量面板 · 移动版</h3>
+            <p>无需下载客户端，手机浏览器打开即可上传片段并预览短剧ai换脸在线结果，适合外拍现场的临时调整。</p>
+            <div class="tag-row"><span class="tag">快速出片</span><span class="tag">移动端</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="88" data-liked="false" aria-pressed="false">👍 88</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="result-hint" id="emptyHint" hidden>没有匹配的换脸方案，请更换关键词或切换筛选条件。</p>
+    </div>
+  </section>
+
+  <section id="workflow" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>短剧ai换脸在线的四步流程</h2>
+        <p>从素材整理到成片导出，短剧换脸的完整链路并不长。把每一步的前置要求做扎实，能显著降低返工率。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>整理主演素材</h3>
+          <p>准备目标人脸的正脸、侧脸与表情素材各数张，光线尽量均匀，避免浓重滤镜与遮挡。</p>
+        </li>
+        <li>
+          <h3>上传短剧片段</h3>
+          <p>选择成片或未调色素材上传，系统自动切分镜头并标出可替换的人脸区间。</p>
+        </li>
+        <li>
+          <h3>绑定角色与预览</h3>
+          <p>为每个角色指定替换人脸，短剧AI换脸工具实时给出预览片段，逐镜头确认表情连贯性。</p>
+        </li>
+        <li>
+          <h3>导出并交付剪辑</h3>
+          <p>选择分辨率与码率导出，建议同时保留原音轨，方便在剪辑软件中进行最后的混音处理。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="scene">
+    <div class="container split">
+      <div>
+        <h2>短剧换脸的常见使用场景</h2>
+        <p>短剧ai换脸在线并不是单纯的娱乐玩法。在真实的制作流程中，它承担着演员档期协调、试镜定型与后期修改等多重职能，帮助剧组在有限周期内完成角色呈现。</p>
+        <ul>
+          <li>演员临时档期冲突，用已授权的人脸素材完成补拍镜头替换。</li>
+          <li>开机前为剧本角色做试妆定型，快速预览不同演员的成片观感。</li>
+          <li>品牌定制短剧中，将品牌代言人准确映射到剧情角色身上。</li>
+          <li>二创剪辑中替换原片角色，规避肖像与版权风险后再发布。</li>
+          <li>老剧翻新时对模糊面部做清晰化重绘，提升画质观感。</li>
+        </ul>
+        <p style="margin-top:1rem;color:var(--c-ink-soft);font-size:.9rem">所有素材使用前需取得肖像授权，平台仅作为技术处理工具，不提供未授权人脸素材。</p>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1601944177325-f8867652837f?auto=format&fit=crop&w=900&q=70" alt="剧组在拍摄现场讨论短剧换脸方案与角色造型的沟通场景" loading="lazy" width="900" height="620">
+      </figure>
+    </div>
+  </section>
+
+  <section id="faq" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于短剧ai换脸在线的常见问题</h2>
+        <p>整理了团队在短剧换脸项目中遇到的高频疑问，涵盖素材要求、处理时长与成片质量。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">短剧换脸需要准备什么样的素材？</button>
+          <div class="faq-a"><p>建议准备目标人脸的正脸、半侧脸与微笑表情素材各若干张，分辨率不低于1080P，光线均匀、无浓重美颜滤镜效果最佳。短剧ai换脸在线在上传时会给出素材可用度评分，评分低于阈值的素材会提示补拍或更换。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">短剧片段有大量侧脸和快速切镜，能处理吗？</button>
+          <div class="faq-a"><p>可以。平台会在切镜处自动分段，对侧脸区域单独提高关键点跟踪权重，快速切镜不会造成跨镜头人脸错位。短剧换脸过程中若出现个别帧抖动，可在预览界面对该镜头重新计算，无需整段返工。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在线处理与本地部署相比，质量有差别吗？</button>
+          <div class="faq-a"><p>在同等参数下成片质量基本一致。云端节点提供稳定的显存与算力，短剧AI换脸工具会自动按素材复杂度分配资源。本地部署更适合超大批量任务或内网环境，可按团队规模自行选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">导出的成片会保留原始音轨吗？</button>
+          <div class="faq-a"><p>会。短剧ai换脸在线默认保留原片音轨与时间码，导出文件可直接拖入剪辑软件与原有工程对齐。若原片存在口型与音轨轻微错位，可在导出设置中开启自动对齐校正。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">素材上传后的隐私与授权如何保障？</button>
+          <div class="faq-a"><p>上传素材仅用于本次处理任务，处理完成后可手动删除云端副本。短剧换脸平台要求使用者提供肖像授权文件，并对处理记录留存日志以备核验，未经授权的使用行为将被暂停账号。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <h2>现在开始你的短剧ai换脸在线体验</h2>
+        <p>上传一段测试片段，即可在浏览器内看到换脸预览效果。团队版支持多账号协作、批量任务排队与成片审阅链接，适合正在推进短剧制作流程的工作室。</p>
+        <div class="hero-actions" style="justify-content:center;margin-top:1.4rem">
+          <a class="btn" href="#tools">选择换脸方案</a>
+          <a class="btn" href="#workflow" style="background:rgba(255,255,255,.18);color:#fff;border-color:rgba(255,255,255,.4)">查看换脸流程</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>短剧ai换脸在线</h3>
+        <p style="font-size:.88rem;color:#a9b0cf">面向短剧制作团队的在线换脸技术服务平台，提供短剧换脸工具评测、成片效果对比与流程指引，帮助创作者高效完成角色替换。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#services">服务能力</a></li>
+          <li><a href="#tools">工具评测</a></li>
+          <li><a href="#workflow">换脸流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容专题</h3>
+        <ul>
+          <li><a href="#scene">短剧换脸场景</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">在线试用</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合规说明</h3>
+        <ul>
+          <li>需提供肖像授权文件</li>
+          <li>素材仅用于本次任务</li>
+          <li>支持处理记录核验</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 短剧ai换脸在线 · 短剧换脸工具与技术解析</span>
+      <span>短剧AI换脸 · 角色替换 · 竖屏成片</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toolbar">
+  <button class="tool-btn" id="shareBtn" title="复制页面链接" aria-label="复制页面链接">🔗</button>
+  <button class="tool-btn" id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"短剧ai换脸在线",
+  "url":"https://duanju-face.example.com/",
+  "description":"短剧ai换脸在线服务平台，提供短剧换脸工具评测、成片效果对比与在线制作流程指引。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"短剧ai换脸在线"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://duanju-face.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base=parseInt(btn.dataset.likes,10);
+    btn.addEventListener('click',function(){
+      var liked=btn.dataset.liked==='true';
+      var n=liked?base:base+1;
+      btn.dataset.liked=liked?'false':'true';
+      btn.classList.toggle('is-liked',!liked);
+      btn.setAttribute('aria-pressed',String(!liked));
+      btn.textContent='👍 '+n;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('is-fav');
+      btn.setAttribute('aria-pressed',String(on));
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏列表':'已取消收藏');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#toolGrid .card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('toolSearch');
+  var hint=document.getElementById('resultHint');
+  var emptyHint=document.getElementById('emptyHint');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tagOk=activeFilter==='all'||card.dataset.tags.split(' ').indexOf(activeFilter)>-1;
+      var text=card.textContent.toLowerCase();
+      var qOk=!q||text.indexOf(q)>-1;
+      var visible=tagOk&&qOk;
+      card.style.display=visible?'':'none';
+      if(visible){shown++;}
+    });
+    var labelMap={all:'全部',fast:'快速出片',hd:'高清成片',batch:'批量处理'};
+    hint.textContent='当前筛选：'+labelMap[activeFilter]+(q?' · 关键词“'+searchInput.value.trim()+'”':'')+' ，共 '+shown+' 项结果。';
+    emptyHint.hidden=shown>0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      var panel=q.nextElementSibling;
+      q.setAttribute('aria-expanded',String(!expanded));
+      panel.style.maxHeight=expanded?'0px':panel.scrollHeight+'px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给制片同事');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>480);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
